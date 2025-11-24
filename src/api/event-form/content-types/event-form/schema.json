@@ -1,0 +1,88 @@
+{
+  "kind": "collectionType",
+  "collectionName": "event_forms",
+  "info": {
+    "singularName": "event-form",
+    "pluralName": "event-forms",
+    "displayName": "Event-Form"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Member_ID": {
+      "type": "string"
+    },
+    "Name": {
+      "type": "string"
+    },
+    "Address": {
+      "type": "text"
+    },
+    "Age": {
+      "type": "integer"
+    },
+    "Phone_Number": {
+      "type": "biginteger"
+    },
+    "WhatsApp_Number": {
+      "type": "biginteger"
+    },
+    "Photo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "QRCode": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Company_ID": {
+      "type": "string"
+    },
+    "Gender": {
+      "type": "enumeration",
+      "enum": [
+        "Male",
+        "Female",
+        "Others"
+      ]
+    },
+    "Email": {
+      "type": "email"
+    },
+    "IsWinnned": {
+      "type": "boolean"
+    },
+    "IsGiftReceived": {
+      "type": "boolean"
+    },
+    "Veg_Count": {
+      "type": "integer"
+    },
+    "Non_Veg_Count": {
+      "type": "integer"
+    },
+    "Adult_Count": {
+      "type": "integer"
+    },
+    "Children_Count": {
+      "type": "integer"
+    },
+    "IsPresent": {
+      "type": "boolean"
+    }
+  }
+}

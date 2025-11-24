@@ -19,15 +19,19 @@
     "@strapi/plugin-cloud": "5.31.0",
     "@strapi/plugin-users-permissions": "5.31.0",
     "@strapi/strapi": "5.31.0",
+    "bcryptjs": "^3.0.3",
     "better-sqlite3": "12.4.1",
     "fs-extra": "^10.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mailer": "^0.6.7",
     "mime-types": "^2.1.27",
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
-    "react-router-dom": "^6.0.0",
-    "styled-components": "^6.0.0"
+    "nodemailer": "^7.0.10",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.2",
+    "styled-components": "^6.1.19"
   },
-  "devDependencies": {},
   "engines": {
     "node": ">=20.0.0 <=24.x.x",
     "npm": ">=6.0.0"
@@ -35,5 +39,8 @@
   "strapi": {
     "uuid": "8ddddba9-7343-42b1-a847-bcdeb2bdf8df",
     "installId": "715b0c611e960634686dc09386faf8ed0d482c905dd014744d85f98efd56f285"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
   }
 }
